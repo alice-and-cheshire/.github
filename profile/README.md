@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.svg" width="160" alt="Alice &amp; Cheshire: a grin and a glowing ring"></p>
+
 # Alice & Cheshire
 
 Open software for **Yandex Station** smart speakers: replacement firmware that runs on the
